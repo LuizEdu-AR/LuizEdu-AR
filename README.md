@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=43FFD1&center=true&vCenter=true&width=650&lines=Designing+meaningful+experiences;Building+digital+solutions;Connecting+design+and+technology)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=firefox&logoColor=43FFD1)](https://www.luizeduardo.dev.br)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=firefox&logoColor=43FFD1)](https://portfolio-luizedu.vercel.app/)
 [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/luiz-eduardo-745440292/)
 [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=43FFD1)](mailto:luizedu.btiufersa@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=43FFD1)](https://www.instagram.com/luizeduardoar/)
@@ -101,7 +101,7 @@ The following technologies reflect my hands-on project experience and ongoing le
 | **SSFD Management System** | Community management tools for attendance, roles and inspection workflows. | Node.js, Discord.js, Firebase |
 | **Harmony Custom** | Web-based management platform with role-based access, customer records and operational tools. | React, Firebase, Cloudinary |
 
-Explore my [public repositories](https://github.com/LuizEdu-AR?tab=repositories) and [portfolio](https://www.luizeduardo.dev.br) for more of my work.
+Explore my [public repositories](https://github.com/LuizEdu-AR?tab=repositories) and [portfolio](https://portfolio-luizedu.vercel.app/) for more of my work.
 
 ## GitHub Activity
 
@@ -115,7 +115,7 @@ Explore my [public repositories](https://github.com/LuizEdu-AR?tab=repositories)
 
 I'm always interested in exchanging ideas, collaborating on projects and exploring opportunities at the intersection of design and software development.
 
-**Portfolio:** [www.luizeduardo.dev.br](https://www.luizeduardo.dev.br)  
+**Portfolio:** [portfolio-luizedu.vercel.app](https://portfolio-luizedu.vercel.app/)  
 **Email:** [luizedu.btiufersa@gmail.com](mailto:luizedu.btiufersa@gmail.com)
 
 <div align="center">
