@@ -9,7 +9,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=43FFD1&center=true&vCenter=true&width=650&lines=Designing+meaningful+experiences;Building+digital+solutions;Connecting+design+and+technology)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=firefox&logoColor=43FFD1)](https://www.luizeduardo.dev.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=43FFD1)](https://www.linkedin.com/in/luiz-eduardo-745440292/)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/luiz-eduardo-745440292/)
 [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=43FFD1)](mailto:luizedu.btiufersa@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=43FFD1)](https://www.instagram.com/luizeduardoar/)
 
@@ -36,16 +36,16 @@ The following technologies reflect my hands-on project experience and ongoing le
 ### Design & Prototyping
 
 ![Figma](https://img.shields.io/badge/Figma-161B22?style=for-the-badge&logo=figma&logoColor=43FFD1)
-![Design Systems](https://img.shields.io/badge/Design%20Systems-161B22?style=for-the-badge&color=161B22)
-![UI/UX Design](https://img.shields.io/badge/UI%2FUX%20Design-161B22?style=for-the-badge&color=161B22)
-![Prototyping](https://img.shields.io/badge/Prototyping-161B22?style=for-the-badge&color=161B22)
+![Design Systems](assets/badges/design-systems.svg)
+![UI/UX Design](assets/badges/ui-ux-design.svg)
+![Prototyping](assets/badges/prototyping.svg)
 
 ### Front-End Development
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=43FFD1)
 ![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=43FFD1)
 ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=43FFD1)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=43FFD1)
+![CSS3](assets/badges/css3.svg)
 ![Vite](https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=43FFD1)
 ![React Router](https://img.shields.io/badge/React%20Router-161B22?style=for-the-badge&logo=reactrouter&logoColor=43FFD1)
 
@@ -54,18 +54,18 @@ The following technologies reflect my hands-on project experience and ongoing le
 ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=43FFD1)
 ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=43FFD1)
 ![Firestore](https://img.shields.io/badge/Firestore-161B22?style=for-the-badge&logo=firebase&logoColor=43FFD1)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-161B22?style=for-the-badge&color=161B22)
-![WebSocket](https://img.shields.io/badge/WebSocket-161B22?style=for-the-badge&color=161B22)
+![REST APIs](assets/badges/rest-apis.svg)
+![WebSocket](assets/badges/websocket.svg)
 ![Discord.js](https://img.shields.io/badge/Discord.js-161B22?style=for-the-badge&logo=discorddotjs&logoColor=43FFD1)
 
 ### Cloud & Infrastructure
 
-![AWS](https://img.shields.io/badge/AWS-161B22?style=for-the-badge&logo=amazonwebservices&logoColor=43FFD1)
-![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-161B22?style=for-the-badge&logo=awslambda&logoColor=43FFD1)
-![API Gateway](https://img.shields.io/badge/API%20Gateway-161B22?style=for-the-badge&logo=amazonapigateway&logoColor=43FFD1)
-![Amazon Cognito](https://img.shields.io/badge/Amazon%20Cognito-161B22?style=for-the-badge&logo=amazoncognito&logoColor=43FFD1)
-![AWS Amplify](https://img.shields.io/badge/AWS%20Amplify-161B22?style=for-the-badge&logo=awsamplify&logoColor=43FFD1)
-![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-161B22?style=for-the-badge&logo=oracle&logoColor=43FFD1)
+![AWS](assets/badges/aws.svg)
+![AWS Lambda](assets/badges/aws-lambda.svg)
+![API Gateway](assets/badges/api-gateway.svg)
+![Amazon Cognito](assets/badges/amazon-cognito.svg)
+![AWS Amplify](assets/badges/aws-amplify.svg)
+![Oracle Cloud](assets/badges/oracle-cloud.svg)
 ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=43FFD1)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-161B22?style=for-the-badge&logo=cloudinary&logoColor=43FFD1)
 ![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=43FFD1)
@@ -74,13 +74,13 @@ The following technologies reflect my hands-on project experience and ongoing le
 ### AI & Integrations
 
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-161B22?style=for-the-badge&logo=googlegemini&logoColor=43FFD1)
-![Automation](https://img.shields.io/badge/Automation-161B22?style=for-the-badge&color=161B22)
+![Automation](assets/badges/automation.svg)
 
 ### Development Tools
 
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=43FFD1)
 ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=43FFD1)
-![VS Code](https://img.shields.io/badge/VS%20Code-161B22?style=for-the-badge&color=161B22)
+![VS Code](assets/badges/vs-code.svg)
 ![npm](https://img.shields.io/badge/npm-161B22?style=for-the-badge&logo=npm&logoColor=43FFD1)
 ![Notion](https://img.shields.io/badge/Notion-161B22?style=for-the-badge&logo=notion&logoColor=43FFD1)
 ![Jira](https://img.shields.io/badge/Jira-161B22?style=for-the-badge&logo=jira&logoColor=43FFD1)
@@ -107,10 +107,7 @@ Explore my [public repositories](https://github.com/LuizEdu-AR?tab=repositories)
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=LuizEdu-AR&show_icons=true&hide_border=true&bg_color=161B22&title_color=43FFD1&icon_color=43FFD1&text_color=E6EDF3" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizEdu-AR&layout=compact&hide_border=true&bg_color=161B22&title_color=43FFD1&text_color=E6EDF3" alt="Most used languages in public repositories" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LuizEdu-AR&bg_color=161B22&color=43FFD1&line=43FFD1&point=E6EDF3&hide_border=true&area=true&area_color=43FFD1" alt="GitHub contribution activity graph" />
+<img width="100%" src="assets/github-activity.svg" alt="GitHub activity and public repository languages" />
 
 </div>
 
